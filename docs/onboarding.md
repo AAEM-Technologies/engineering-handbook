@@ -4,7 +4,7 @@ Welcome to AAEM Technologies. This page gets you from zero to your first merged 
 
 ## 1. Access checklist (owner completes)
 
-- [ ] Added to GitHub org `aaemtechnologies` (team: `developers` or `contractors`)
+- [ ] Added to GitHub org `AAEM-Technologies` (team: `developers` or `contractors`)
 - [ ] 2FA enabled on your GitHub account (required by the org)
 - [ ] Added to Confluence + Jira (aaemtechnologies.atlassian.net)
 - [ ] Firebase access: **dev projects only** unless approved for prod
