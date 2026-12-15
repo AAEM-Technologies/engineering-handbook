@@ -20,9 +20,9 @@ The single source of truth for **how AAEM builds software**: architecture decisi
 
 | Repo | Purpose | Hosting |
 |---|---|---|
-| `aaemtechnologies/engineering-handbook` | This handbook | — |
-| `aaemtechnologies/aaemtechnologies.com` | Marketing website | Cloudflare Pages |
-| `aaemtechnologies/rewards-pilot` | Rewards Pilot loyalty PWA | Firebase Hosting |
+| [`AAEM-Technologies/engineering-handbook`](https://github.com/AAEM-Technologies/engineering-handbook) | This handbook | — |
+| [`AAEM-Technologies/aaem-website`](https://github.com/AAEM-Technologies/aaem-website) | Marketing website (aaemtechnologies.com) | Cloudflare Pages |
+| [`AAEM-Technologies/aaem-loyalty`](https://github.com/AAEM-Technologies/aaem-loyalty) (private) | Rewards Pilot loyalty PWA (rewards.aaemtechnologies.com) | Cloudflare Pages for now; moving to Firebase Hosting ([ADR-0002](docs/adr/0002-hosting-strategy.md)) |
 
 _Update this table whenever a repo is added._
 
