@@ -18,6 +18,7 @@ They are never deleted — if a decision changes, write a new ADR and mark the o
 | [0002](0002-hosting-strategy.md) | Hosting: Firebase Hosting for Firebase apps, Cloudflare Pages for static sites | Accepted | 2026-12-02 |
 | [0003](0003-ci-cd-github-actions.md) | CI/CD with GitHub Actions and separate dev/prod Firebase projects | Accepted | 2026-12-02 |
 | [0004](0004-documentation-strategy.md) | Docs-as-code in repos, business docs in Confluence | Accepted | 2026-12-02 |
+| [0005](0005-website-cloudflare-builds.md) | Marketing website: deploy with Cloudflare Pages builds | Accepted | 2026-12-15 |
 
 ## Statuses
 
