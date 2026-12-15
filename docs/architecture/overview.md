@@ -1,12 +1,12 @@
 # AAEM Technologies — Architecture Overview
 
-_Last updated: 2026-12-02. Diagrams are Mermaid and render on GitHub; edit them as text._
+_Last updated: 2026-12-15. Diagrams are Mermaid and render on GitHub; edit them as text._
 
 ## Platform at a glance
 
 ```mermaid
 flowchart TB
-    dev([Developer / Contractor]) -->|push / PR| gh[GitHub org<br/>aaemtechnologies]
+    dev([Developer / Contractor]) -->|push / PR| gh[GitHub org<br/>AAEM-Technologies]
     gh --> gha[GitHub Actions<br/>build · test · deploy]
 
     subgraph CF [Cloudflare]
@@ -20,7 +20,7 @@ flowchart TB
         auth[Firebase Auth]
     end
 
-    gha -->|wrangler deploy| web
+    gh -->|Cloudflare builds<br/>on push to main| web
     gha -->|firebase deploy| host
     dns --> web
     dns -->|app subdomain| host
@@ -54,6 +54,10 @@ flowchart TB
 ```
 
 See [ADR-0002](../adr/0002-hosting-strategy.md) for why.
+
+> **Current state:** Rewards Pilot still runs on Cloudflare Pages with manual uploads. The Firebase parts of these
+> diagrams are the target, tracked in Jira RP-1. The marketing site is live as shown
+> ([ADR-0005](../adr/0005-website-cloudflare-builds.md)).
 
 ## Environments
 
